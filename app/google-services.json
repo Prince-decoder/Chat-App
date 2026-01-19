@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "518180072368",
+    "project_id": "first-project-7d2b6",
+    "storage_bucket": "first-project-7d2b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:518180072368:android:998698f1f97320e0fe8475",
+        "android_client_info": {
+          "package_name": "com.ChatApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCHDEOcHzV4EUkKUojH-lK4yzlTXgs8vE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:518180072368:android:243d769f8cdb5aa2fe8475",
+        "android_client_info": {
+          "package_name": "com.bank.practice_chatroom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCHDEOcHzV4EUkKUojH-lK4yzlTXgs8vE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
