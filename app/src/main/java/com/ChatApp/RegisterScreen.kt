@@ -23,9 +23,11 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
+import com.ChatApp.DataManagement.AuthViewModel
 
 @Composable
-fun RegisterPage(navController: NavController)
+fun RegisterPage(
+    authViewModel: AuthViewModel,navController: NavController)
 {
     var Fname by remember { mutableStateOf("") }
     var Lname by remember { mutableStateOf("") }
@@ -60,7 +62,14 @@ fun RegisterPage(navController: NavController)
             modifier = Modifier.fillMaxWidth())
 
         Spacer(modifier = Modifier.height(10.dp))
-        Button(onClick = {}, modifier = Modifier.fillMaxWidth())
+        Button(onClick = {
+            authViewModel.signUp(email = email, firstname = Fname, lastname = Lname, password = password)
+            email=""
+            password =""
+            Fname=""
+            Lname= ""
+            navController.navigate(Screens.Login.route)
+        }, modifier = Modifier.fillMaxWidth())
         {
              Text("Sign Up")
         }
